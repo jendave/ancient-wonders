@@ -684,11 +684,11 @@
         100
       ],
       "_id": "QzniAaxfMHZ3vqvb",
-      "type": "text",
-      "img": null,
+      "type": "document",
       "weight": 1,
       "drawn": false,
       "flags": {},
+      "img": "icons/dice/d10black.svg",
       "_stats": {
         "coreVersion": "13.351",
         "systemId": null,
@@ -700,9 +700,37 @@
         "duplicateSource": null,
         "exportSource": null
       },
-      "description": "Roll twice",
-      "name": "",
+      "description": "<p>Roll twice</p>",
+      "name": "Planetside Peril - Lifeless",
+      "documentUuid": "Compendium.ancient-wonders.ancientwondersoracles.RollTable.LUkkpeADKgbtVKdp",
       "_key": "!tables.results!LUkkpeADKgbtVKdp.QzniAaxfMHZ3vqvb"
+    },
+    {
+      "range": [
+        100,
+        100
+      ],
+      "_id": "gq1bYRLy0N4105bo",
+      "type": "document",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "<p>Roll twice</p>",
+      "name": "Planetside Peril - Lifeless",
+      "documentUuid": "Compendium.ancient-wonders.ancientwondersoracles.RollTable.LUkkpeADKgbtVKdp",
+      "_key": "!tables.results!LUkkpeADKgbtVKdp.gq1bYRLy0N4105bo"
     }
   ],
   "folder": "Xme28qJBZvc3Owpj",

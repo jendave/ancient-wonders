@@ -450,11 +450,11 @@
         97
       ],
       "_id": "FU68L68xbWSKgvpk",
-      "type": "text",
-      "img": null,
+      "type": "document",
       "weight": 1,
       "drawn": false,
       "flags": {},
+      "img": "icons/dice/d10black.svg",
       "_stats": {
         "coreVersion": "13.351",
         "systemId": null,
@@ -466,9 +466,37 @@
         "duplicateSource": null,
         "exportSource": null
       },
-      "description": "Roll twice",
-      "name": "",
+      "description": "<p>Roll twice</p>",
+      "name": "Space Sightings (Outlands)",
+      "documentUuid": "Compendium.ancient-wonders.ancientwondersoracles.RollTable.BJoe21HFX9f6knKl",
       "_key": "!tables.results!BJoe21HFX9f6knKl.FU68L68xbWSKgvpk"
+    },
+    {
+      "range": [
+        92,
+        97
+      ],
+      "_id": "awdEs5plO6hBtgKo",
+      "type": "document",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "<p>Roll twice</p>",
+      "name": "Space Sightings (Outlands)",
+      "documentUuid": "Compendium.ancient-wonders.ancientwondersoracles.RollTable.BJoe21HFX9f6knKl",
+      "_key": "!tables.results!BJoe21HFX9f6knKl.awdEs5plO6hBtgKo"
     },
     {
       "range": [
@@ -476,11 +504,11 @@
         100
       ],
       "_id": "BTzULweZaJJflfOQ",
-      "type": "text",
-      "img": null,
+      "type": "document",
       "weight": 1,
       "drawn": false,
       "flags": {},
+      "img": "icons/dice/d10black.svg",
       "_stats": {
         "coreVersion": "13.351",
         "systemId": null,
@@ -492,9 +520,64 @@
         "duplicateSource": null,
         "exportSource": null
       },
-      "description": "Roll three times",
-      "name": "",
+      "description": "<p>Roll three times</p>",
+      "name": "Space Sightings (Outlands)",
+      "documentUuid": "Compendium.ancient-wonders.ancientwondersoracles.RollTable.BJoe21HFX9f6knKl",
       "_key": "!tables.results!BJoe21HFX9f6knKl.BTzULweZaJJflfOQ"
+    },
+    {
+      "range": [
+        98,
+        100
+      ],
+      "_id": "k31hFZGudVterfVW",
+      "type": "document",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "<p>Roll three times</p>",
+      "name": "Space Sightings (Outlands)",
+      "documentUuid": "Compendium.ancient-wonders.ancientwondersoracles.RollTable.BJoe21HFX9f6knKl",
+      "_key": "!tables.results!BJoe21HFX9f6knKl.k31hFZGudVterfVW"
+    },
+    {
+      "range": [
+        98,
+        100
+      ],
+      "_id": "kJhcvAqsPaS8TUdc",
+      "type": "document",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "<p>Roll three times</p>",
+      "name": "Space Sightings (Outlands)",
+      "documentUuid": "Compendium.ancient-wonders.ancientwondersoracles.RollTable.BJoe21HFX9f6knKl",
+      "_key": "!tables.results!BJoe21HFX9f6knKl.kJhcvAqsPaS8TUdc"
     }
   ],
   "folder": "7uxBCFUpOp93TVqm",

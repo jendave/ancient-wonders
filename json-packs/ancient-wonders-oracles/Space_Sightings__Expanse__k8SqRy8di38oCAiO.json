@@ -450,11 +450,11 @@
         97
       ],
       "_id": "ycO1kKIS8wGOhXEx",
-      "type": "text",
-      "img": null,
+      "type": "document",
       "weight": 1,
       "drawn": false,
       "flags": {},
+      "img": "icons/dice/d10black.svg",
       "_stats": {
         "coreVersion": "13.351",
         "systemId": null,
@@ -466,9 +466,37 @@
         "duplicateSource": null,
         "exportSource": null
       },
-      "description": "Roll twice",
-      "name": "",
+      "description": "<p>Roll twice</p>",
+      "name": "Space Sightings (Expanse)",
+      "documentUuid": "Compendium.ancient-wonders.ancientwondersoracles.RollTable.k8SqRy8di38oCAiO",
       "_key": "!tables.results!k8SqRy8di38oCAiO.ycO1kKIS8wGOhXEx"
+    },
+    {
+      "range": [
+        92,
+        97
+      ],
+      "_id": "Awwv9HG1hTHK5IEj",
+      "type": "document",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "<p>Roll twice</p>",
+      "name": "Space Sightings (Expanse)",
+      "documentUuid": "Compendium.ancient-wonders.ancientwondersoracles.RollTable.k8SqRy8di38oCAiO",
+      "_key": "!tables.results!k8SqRy8di38oCAiO.Awwv9HG1hTHK5IEj"
     },
     {
       "range": [
@@ -476,11 +504,11 @@
         100
       ],
       "_id": "yEdZRek3rodhzZQG",
-      "type": "text",
-      "img": null,
+      "type": "document",
       "weight": 1,
       "drawn": false,
       "flags": {},
+      "img": "icons/dice/d10black.svg",
       "_stats": {
         "coreVersion": "13.351",
         "systemId": null,
@@ -492,9 +520,64 @@
         "duplicateSource": null,
         "exportSource": null
       },
-      "description": "Roll three times",
-      "name": "",
+      "description": "<p>Roll three times</p>",
+      "name": "Space Sightings (Expanse)",
+      "documentUuid": "Compendium.ancient-wonders.ancientwondersoracles.RollTable.k8SqRy8di38oCAiO",
       "_key": "!tables.results!k8SqRy8di38oCAiO.yEdZRek3rodhzZQG"
+    },
+    {
+      "range": [
+        98,
+        100
+      ],
+      "_id": "Y0yFlS4Zj1zigxZz",
+      "type": "document",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "<p>Roll three times</p>",
+      "name": "Space Sightings (Expanse)",
+      "documentUuid": "Compendium.ancient-wonders.ancientwondersoracles.RollTable.k8SqRy8di38oCAiO",
+      "_key": "!tables.results!k8SqRy8di38oCAiO.Y0yFlS4Zj1zigxZz"
+    },
+    {
+      "range": [
+        98,
+        100
+      ],
+      "_id": "cqdlaPZlpoL80mua",
+      "type": "document",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "<p>Roll three times</p>",
+      "name": "Space Sightings (Expanse)",
+      "documentUuid": "Compendium.ancient-wonders.ancientwondersoracles.RollTable.k8SqRy8di38oCAiO",
+      "_key": "!tables.results!k8SqRy8di38oCAiO.cqdlaPZlpoL80mua"
     }
   ],
   "folder": "7uxBCFUpOp93TVqm",

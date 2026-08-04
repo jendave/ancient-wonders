@@ -191,11 +191,11 @@
         100
       ],
       "_id": "YTJZF50G2JmCtc0c",
-      "type": "text",
-      "img": "icons/dice/d10black.svg",
+      "type": "document",
       "weight": 1,
       "drawn": false,
       "flags": {},
+      "img": "icons/dice/d10black.svg",
       "_stats": {
         "coreVersion": "13.351",
         "systemId": null,
@@ -207,9 +207,37 @@
         "duplicateSource": null,
         "exportSource": null
       },
-      "description": "Roll twice",
-      "name": "",
+      "description": "<p>Roll twice</p>",
+      "name": "Orbital Feature",
+      "documentUuid": "Compendium.ancient-wonders.ancientwondersoracles.RollTable.0JCPbltRMFdooqOh",
       "_key": "!tables.results!0JCPbltRMFdooqOh.YTJZF50G2JmCtc0c"
+    },
+    {
+      "range": [
+        93,
+        100
+      ],
+      "_id": "NlvE8Cp9Bss82cwM",
+      "type": "document",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "<p>Roll twice</p>",
+      "name": "Orbital Feature",
+      "documentUuid": "Compendium.ancient-wonders.ancientwondersoracles.RollTable.0JCPbltRMFdooqOh",
+      "_key": "!tables.results!0JCPbltRMFdooqOh.NlvE8Cp9Bss82cwM"
     }
   ],
   "folder": "GvsmSMYbvgjEYSQc",

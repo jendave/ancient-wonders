@@ -321,11 +321,11 @@
         100
       ],
       "_id": "0vn0m4tIMXg79atB",
-      "type": "text",
-      "img": null,
+      "type": "document",
       "weight": 1,
       "drawn": false,
       "flags": {},
+      "img": "icons/dice/d10black.svg",
       "_stats": {
         "coreVersion": "13.351",
         "systemId": null,
@@ -337,9 +337,37 @@
         "duplicateSource": null,
         "exportSource": null
       },
-      "description": "Roll twice",
-      "name": "",
+      "description": "<p>Roll twice</p>",
+      "name": "Splinter Shape",
+      "documentUuid": "Compendium.ancient-wonders.ancientwondersoracles.RollTable.yhKngCJaytFbeUor",
       "_key": "!tables.results!yhKngCJaytFbeUor.0vn0m4tIMXg79atB"
+    },
+    {
+      "range": [
+        86,
+        100
+      ],
+      "_id": "QXd7DqPexxG5PVcV",
+      "type": "document",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "<p>Roll twice</p>",
+      "name": "Splinter Shape",
+      "documentUuid": "Compendium.ancient-wonders.ancientwondersoracles.RollTable.yhKngCJaytFbeUor",
+      "_key": "!tables.results!yhKngCJaytFbeUor.QXd7DqPexxG5PVcV"
     }
   ],
   "folder": "TeD2FCTVTXBuwiAN",

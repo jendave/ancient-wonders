@@ -295,11 +295,11 @@
         100
       ],
       "_id": "7Shp8Bkg72HdGyn5",
-      "type": "text",
-      "img": "icons/dice/d10black.svg",
+      "type": "document",
       "weight": 1,
       "drawn": false,
       "flags": {},
+      "img": "icons/dice/d10black.svg",
       "_stats": {
         "coreVersion": "13.351",
         "systemId": null,
@@ -311,9 +311,37 @@
         "duplicateSource": null,
         "exportSource": null
       },
-      "description": "Roll twice",
-      "name": "",
+      "description": "<p>Roll twice</p>",
+      "name": "Open Sea Peril",
+      "documentUuid": "Compendium.ancient-wonders.ancientwondersoracles.RollTable.OfbAOzsMalqv1F68",
       "_key": "!tables.results!OfbAOzsMalqv1F68.7Shp8Bkg72HdGyn5"
+    },
+    {
+      "range": [
+        92,
+        100
+      ],
+      "_id": "J2fIDmVJgBeBQdPo",
+      "type": "document",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "<p>Roll twice</p>",
+      "name": "Open Sea Peril",
+      "documentUuid": "Compendium.ancient-wonders.ancientwondersoracles.RollTable.OfbAOzsMalqv1F68",
+      "_key": "!tables.results!OfbAOzsMalqv1F68.J2fIDmVJgBeBQdPo"
     }
   ],
   "folder": "gqk7xGweM3UMtnW2",

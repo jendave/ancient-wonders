@@ -2,6 +2,10 @@
 
 [Ancient Wonders for FoundryVTT](https://foundryvtt.com/packages/ancient-wonders)
 
+## [1.3.0](https://github.com/jendave/ancient-wonders/blob/main/CHANGELOG.md) (2026-08-xx)
+
+* Add "Roll twice" and "Roll three times" functionality to tables.
+
 ## [1.2.0](https://github.com/jendave/ancient-wonders/blob/main/CHANGELOG.md) (2026-07-08)
 
 * Create build process.

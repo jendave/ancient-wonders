@@ -347,11 +347,11 @@
         100
       ],
       "_id": "ELU1XFEBJ0XpKPIT",
-      "type": "text",
-      "img": "icons/dice/d10black.svg",
+      "type": "document",
       "weight": 1,
       "drawn": false,
       "flags": {},
+      "img": "icons/dice/d10black.svg",
       "_stats": {
         "coreVersion": "13.351",
         "systemId": null,
@@ -363,9 +363,37 @@
         "duplicateSource": null,
         "exportSource": null
       },
-      "description": "Roll twice",
-      "name": "",
+      "description": "<p>Roll twice</p>",
+      "name": "Unidentified Megastructure Purpose",
+      "documentUuid": "Compendium.ancient-wonders.ancientwondersoracles.RollTable.Wd7B0eXGT9gYEH9y",
       "_key": "!tables.results!Wd7B0eXGT9gYEH9y.ELU1XFEBJ0XpKPIT"
+    },
+    {
+      "range": [
+        96,
+        100
+      ],
+      "_id": "ofor7p2VEDuZ6iof",
+      "type": "document",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "<p>Roll twice</p>",
+      "name": "Unidentified Megastructure Purpose",
+      "documentUuid": "Compendium.ancient-wonders.ancientwondersoracles.RollTable.Wd7B0eXGT9gYEH9y",
+      "_key": "!tables.results!Wd7B0eXGT9gYEH9y.ofor7p2VEDuZ6iof"
     }
   ],
   "folder": "EpVZ9VKEG5R6Tr0s",

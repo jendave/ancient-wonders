@@ -304,11 +304,11 @@
         100
       ],
       "_id": "273c1e8c0a1519f0",
-      "type": "text",
-      "img": "icons/dice/d10black.svg",
+      "type": "document",
       "weight": 1,
       "drawn": false,
       "flags": {},
+      "img": "icons/dice/d10black.svg",
       "_stats": {
         "coreVersion": "13.351",
         "systemId": null,
@@ -320,9 +320,37 @@
         "duplicateSource": null,
         "exportSource": null
       },
-      "description": "Roll twice",
-      "name": "",
+      "description": "<p>Roll twice</p>",
+      "name": "Faction Fringe Group",
+      "documentUuid": "Compendium.ancient-wonders.ancientwondersoracles.RollTable.l5K7B1gGYVnHyE8w",
       "_key": "!tables.results!l5K7B1gGYVnHyE8w.273c1e8c0a1519f0"
+    },
+    {
+      "range": [
+        96,
+        100
+      ],
+      "_id": "dbCuIsXTwbfC2xIL",
+      "type": "document",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "<p>Roll twice</p>",
+      "name": "Faction Fringe Group",
+      "documentUuid": "Compendium.ancient-wonders.ancientwondersoracles.RollTable.l5K7B1gGYVnHyE8w",
+      "_key": "!tables.results!l5K7B1gGYVnHyE8w.dbCuIsXTwbfC2xIL"
     }
   ],
   "folder": "Vxxnc89YzwMyYvbP",

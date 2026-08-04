@@ -564,11 +564,11 @@
         100
       ],
       "_id": "13028eed833d457e",
-      "type": "text",
-      "img": "icons/dice/d10black.svg",
+      "type": "document",
       "weight": 1,
       "drawn": false,
       "flags": {},
+      "img": "icons/dice/d10black.svg",
       "_stats": {
         "coreVersion": "13.351",
         "systemId": null,
@@ -580,9 +580,37 @@
         "duplicateSource": null,
         "exportSource": null
       },
-      "description": "Ships in conflict (roll twice)",
-      "name": "",
+      "description": "<p>Ships in conflict (roll twice)</p>",
+      "name": "Starship Type",
+      "documentUuid": "Compendium.ancient-wonders.ancientwondersoracles.RollTable.k7Dk6GrZu3lIwLTP",
       "_key": "!tables.results!k7Dk6GrZu3lIwLTP.13028eed833d457e"
+    },
+    {
+      "range": [
+        95,
+        100
+      ],
+      "_id": "sDu8Y62CTEDHpp41",
+      "type": "document",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "<p>Ships in conflict (roll twice)</p>",
+      "name": "Starship Type",
+      "documentUuid": "Compendium.ancient-wonders.ancientwondersoracles.RollTable.k7Dk6GrZu3lIwLTP",
+      "_key": "!tables.results!k7Dk6GrZu3lIwLTP.sDu8Y62CTEDHpp41"
     }
   ],
   "folder": "Vxxnc89YzwMyYvbP",

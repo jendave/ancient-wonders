@@ -216,11 +216,11 @@
         100
       ],
       "_id": "7VuzAPJ8IbEUMvhO",
-      "type": "text",
-      "img": "icons/dice/d10black.svg",
+      "type": "document",
       "weight": 1,
       "drawn": false,
       "flags": {},
+      "img": "icons/dice/d10black.svg",
       "_stats": {
         "coreVersion": "13.351",
         "systemId": null,
@@ -232,9 +232,37 @@
         "duplicateSource": null,
         "exportSource": null
       },
-      "description": "Roll twice",
-      "name": "",
+      "description": "<p>Roll twice</p>",
+      "name": "Planetside Waypoint - Outlands",
+      "documentUuid": "Compendium.ancient-wonders.ancientwondersoracles.RollTable.J6Gt68lVBqepfV7p",
       "_key": "!tables.results!J6Gt68lVBqepfV7p.7VuzAPJ8IbEUMvhO"
+    },
+    {
+      "range": [
+        96,
+        100
+      ],
+      "_id": "vnn7Sm1shFyguJky",
+      "type": "document",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "<p>Roll twice</p>",
+      "name": "Planetside Waypoint - Outlands",
+      "documentUuid": "Compendium.ancient-wonders.ancientwondersoracles.RollTable.J6Gt68lVBqepfV7p",
+      "_key": "!tables.results!J6Gt68lVBqepfV7p.vnn7Sm1shFyguJky"
     }
   ],
   "folder": "bS3dJ6VM5RDAIgcI",
