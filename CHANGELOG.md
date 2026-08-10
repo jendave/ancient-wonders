@@ -2,6 +2,10 @@
 
 [Ancient Wonders for FoundryVTT](https://foundryvtt.com/packages/ancient-wonders)
 
+## [1.2.2](https://github.com/jendave/ancient-wonders/blob/main/CHANGELOG.md) (2026-08-09)
+
+* Update Core oracles links.
+
 ## [1.2.1](https://github.com/jendave/ancient-wonders/blob/main/CHANGELOG.md) (2026-08-07)
 
 * Add "Roll twice" and "Roll three times" functionality to tables.
