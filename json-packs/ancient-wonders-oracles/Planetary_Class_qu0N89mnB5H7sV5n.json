@@ -213,7 +213,7 @@
     },
     {
       "range": [
-        36,
+        39,
         46
       ],
       "_id": "KiKC4QZvgVJ9OuDB",
@@ -233,7 +233,7 @@
         "duplicateSource": null,
         "exportSource": null
       },
-      "description": "<p>&gt;Furnace World; pg 52</p>",
+      "description": "&gt;Furnace World; pg 52",
       "name": "",
       "documentUuid": null,
       "_key": "!tables.results!qu0N89mnB5H7sV5n.KiKC4QZvgVJ9OuDB"
@@ -260,7 +260,7 @@
         "duplicateSource": null,
         "exportSource": null
       },
-      "description": "<p>&gt;Jovian World; pg 58</p>",
+      "description": "&gt;Jovian World; pg 58",
       "name": "",
       "documentUuid": null,
       "_key": "!tables.results!qu0N89mnB5H7sV5n.7NPs5G33j8DAFY5u"

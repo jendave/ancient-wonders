@@ -2,6 +2,16 @@
 
 [Ancient Wonders for FoundryVTT](https://foundryvtt.com/packages/ancient-wonders)
 
+## [1.3.0](https://github.com/jendave/ancient-wonders/blob/main/CHANGELOG.md) (2026-12-14)
+
+* Updated typos in the Oracle tables.
+  * Several tables had incorrect ranges.
+  * Typos from the PDF have been communicated to the Ancient Wonders team.
+* Add the Ancient Wonders planet types to the Location sheet's planet list: Anomalous, Chemical, Crystalline, Ecumenopolis, Karst, Kintsugi, Living, Metallic, Quarry and Tidally-Locked Worlds. Each shows its own oracles on the sheet.
+* Add the extra Ancient Wonders oracles (Biome, Biome Diversity, Biome Feature, Planetary Heat and more) to the standard Starforged planet types on the Location sheet.
+* The random planet type button rolls the Ancient Wonders Planetary Class table.
+* Requires a version of the Ironsworn & Starforged Game System with location sheet extensions. Older versions are unaffected.
+
 ## [1.2.2](https://github.com/jendave/ancient-wonders/blob/main/CHANGELOG.md) (2026-08-09)
 
 * Update Core oracles links.

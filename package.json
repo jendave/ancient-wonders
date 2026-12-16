@@ -3,9 +3,11 @@
   "name": "ancient-wonders",
   "description": "Ancient Wonders module for Foundry VTT",
   "license": "SEE LICENSE IN LICENSE",
+  "type": "module",
   "scripts": {
     "clean": "rm -rf dist",
-    "build": "npm run clean && script/stage-dist && script/build-packs",
+    "validate": "node script/validate-planets.mjs",
+    "build": "npm run clean && npm run validate && script/stage-dist && script/build-packs",
     "pack": "script/build-packs",
     "unpack": "script/extract-packs"
   },

@@ -8,6 +8,7 @@
     "verified": "14",
     "maximum": "14"
   },
+  "esmodules": ["scripts/ancient-wonders.js"],
   "authors": [
     {
       "name": "David Y. Hudson",

@@ -10,6 +10,7 @@ mkdir -p dist
 # Required static files and directories.
 cp module.json dist/
 cp -R assets dist/
+cp -R scripts dist/
 
 # Optional files/directories — copy each only if present.
 for item in docs README.md CHANGELOG.md LICENSE LICENSE-Oracles; do

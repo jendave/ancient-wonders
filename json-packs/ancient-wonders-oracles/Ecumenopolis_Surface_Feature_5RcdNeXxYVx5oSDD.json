@@ -213,32 +213,6 @@
     },
     {
       "range": [
-        25,
-        28
-      ],
-      "_id": "3h4wsZwH0On1imk1",
-      "type": "text",
-      "img": "icons/dice/d10black.svg",
-      "weight": 1,
-      "drawn": false,
-      "flags": {},
-      "_stats": {
-        "coreVersion": "13.351",
-        "systemId": null,
-        "systemVersion": null,
-        "createdTime": null,
-        "modifiedTime": null,
-        "lastModifiedBy": null,
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null
-      },
-      "description": "Erratic weather patterns",
-      "name": "",
-      "_key": "!tables.results!5RcdNeXxYVx5oSDD.3h4wsZwH0On1imk1"
-    },
-    {
-      "range": [
         33,
         36
       ],
@@ -262,32 +236,6 @@
       "description": "Expansive stratification",
       "name": "",
       "_key": "!tables.results!5RcdNeXxYVx5oSDD.buBrpxGTOgCJwD6z"
-    },
-    {
-      "range": [
-        25,
-        28
-      ],
-      "_id": "npq9IFPQzfP2zTDv",
-      "type": "text",
-      "img": "icons/dice/d10black.svg",
-      "weight": 1,
-      "drawn": false,
-      "flags": {},
-      "_stats": {
-        "coreVersion": "13.351",
-        "systemId": null,
-        "systemVersion": null,
-        "createdTime": null,
-        "modifiedTime": null,
-        "lastModifiedBy": null,
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null
-      },
-      "description": "Erratic weather patterns",
-      "name": "",
-      "_key": "!tables.results!5RcdNeXxYVx5oSDD.npq9IFPQzfP2zTDv"
     },
     {
       "range": [

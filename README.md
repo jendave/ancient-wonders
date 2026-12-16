@@ -73,6 +73,23 @@ Macros for the expansion can be found in the `Ancient Wonders Macros` compendium
   * Open the `Ancient Wonders Moves` compendium and copy the Items into the `Items` `Custom Moves` folder.
   * The Moves will be available in the Character sheet under `Custom Moves`.
 
+### Ancient Wonders Planets on the Location Sheet
+
+When you create a Location actor and set its type to `Planet`, the planet type list includes the Ancient Wonders worlds:
+
+* Anomalous, Chemical, Crystalline, Karst, Living, Metallic and Tidally-Locked Worlds
+* Ecumenopolis, Kintsugi World and Quarry World (megastructure worlds)
+
+Choosing one of these types shows its Ancient Wonders oracles as buttons on the sheet, for example Atmosphere, Settlements, Life, Surface Feature and Crystal Type for a Crystalline World. The Settlements button rolls the table for the region selected on the sheet. `First Look` rolls the oracles marked for it, and the dice button next to the name rolls a name when the type has a name table.
+
+The standard Starforged planet types get the extra Ancient Wonders oracles too, such as Biome, Biome Diversity and Biome Feature for Desert, Ice, Jungle, Ocean and Rocky Worlds.
+
+The random planet type button (and `First Look` on a planet without a type) rolls the Ancient Wonders `Planetary Class` table, so it can pick the new world types.
+
+New planet types use the closest Starforged planet token.
+
+Requires a version of the [Ironsworn & Starforged Game System](https://foundryvtt.com/packages/foundry-ironsworn) that supports location sheet extensions. With an older version, the compendiums work as before and the location sheet is unchanged.
+
 ### Planetary Sector Scene
 
 The `Scenes` compendium contains a sample scene for a `Simple Sector Map`. If manually configuring the scene is preferred, following the instructions below.
