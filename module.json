@@ -9,6 +9,13 @@
     "maximum": "14"
   },
   "esmodules": ["scripts/ancient-wonders.js"],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    }
+  ],
   "authors": [
     {
       "name": "David Y. Hudson",

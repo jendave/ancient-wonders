@@ -6,7 +6,7 @@
  *
  * Planet type fields:
  *   value    The stored planet class (actor.system.klass); also matched against the Planetary Class table's results
- *   label    The name shown in the planet type list
+ *   label    The lang/en.json key of the name shown in the planet type list
  *   image    The Starforged planet token used for this type (Starforged-Planet-Token-<image>-01.webp)
  *   names    Table for the "random name" button
  *   oracles  Rows of oracle buttons. A button has a `table`, or `regions` (one table per region: terminus,
@@ -17,7 +17,7 @@
 export const PLANET_TYPES = [
 	{
 		"value": "anomalous",
-		"label": "Anomalous World",
+		"label": "ANCIENT_WONDERS.LOCATION.TYPE.anomalous",
 		"image": "Shattered",
 		"names": "XYrdTwZLqfwJom1z",
 		"oracles": [
@@ -58,7 +58,7 @@ export const PLANET_TYPES = [
 	},
 	{
 		"value": "chemical",
-		"label": "Chemical World",
+		"label": "ANCIENT_WONDERS.LOCATION.TYPE.chemical",
 		"image": "Tainted",
 		"names": "G4Nlj1U3c123cgGi",
 		"oracles": [
@@ -127,7 +127,7 @@ export const PLANET_TYPES = [
 	},
 	{
 		"value": "crystalline",
-		"label": "Crystalline World",
+		"label": "ANCIENT_WONDERS.LOCATION.TYPE.crystalline",
 		"image": "Ice",
 		"names": "DdSmR8LYfk5NWTWY",
 		"oracles": [
@@ -188,7 +188,7 @@ export const PLANET_TYPES = [
 	},
 	{
 		"value": "ecumenopolis",
-		"label": "Ecumenopolis",
+		"label": "ANCIENT_WONDERS.LOCATION.TYPE.ecumenopolis",
 		"image": "Vital",
 		"oracles": [
 			[
@@ -222,7 +222,7 @@ export const PLANET_TYPES = [
 	},
 	{
 		"value": "karst",
-		"label": "Karst World",
+		"label": "ANCIENT_WONDERS.LOCATION.TYPE.karst",
 		"image": "Rocky",
 		"names": "GKIYyv5olJIZrbPG",
 		"oracles": [
@@ -285,7 +285,7 @@ export const PLANET_TYPES = [
 	},
 	{
 		"value": "kintsugi",
-		"label": "Kintsugi World",
+		"label": "ANCIENT_WONDERS.LOCATION.TYPE.kintsugi",
 		"image": "Shattered",
 		"oracles": [
 			[
@@ -333,7 +333,7 @@ export const PLANET_TYPES = [
 	},
 	{
 		"value": "living",
-		"label": "Living World",
+		"label": "ANCIENT_WONDERS.LOCATION.TYPE.living",
 		"image": "Jungle",
 		"names": "QLUTYwlTtUQSFmKk",
 		"oracles": [
@@ -416,7 +416,7 @@ export const PLANET_TYPES = [
 	},
 	{
 		"value": "metallic",
-		"label": "Metallic World",
+		"label": "ANCIENT_WONDERS.LOCATION.TYPE.metallic",
 		"image": "Grave",
 		"names": "b3j1lbHXjeTSok3r",
 		"oracles": [
@@ -471,7 +471,7 @@ export const PLANET_TYPES = [
 	},
 	{
 		"value": "quarry",
-		"label": "Quarry World",
+		"label": "ANCIENT_WONDERS.LOCATION.TYPE.quarry",
 		"image": "Grave",
 		"oracles": [
 			[
@@ -505,7 +505,7 @@ export const PLANET_TYPES = [
 	},
 	{
 		"value": "tidally-locked",
-		"label": "Tidally-Locked World",
+		"label": "ANCIENT_WONDERS.LOCATION.TYPE.tidally-locked",
 		"image": "Desert",
 		"names": "MsnOXgZo8LfU34G1",
 		"oracles": [

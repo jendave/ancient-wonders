@@ -2,6 +2,11 @@
 
 [Ancient Wonders for FoundryVTT](https://foundryvtt.com/packages/ancient-wonders)
 
+## [2.0.1](https://github.com/jendave/ancient-wonders/blob/main/CHANGELOG.md) (2026-12-16)
+
+* Add the "Add planets to Location dialog" game setting, off by default. The Ancient Wonders planet types, the extra oracles on the Starforged planet types and the Planetary Class random type roll are only added to the Location sheet while it is on.
+* List the Ancient Wonders planet types under an "Ancient Wonders" heading in the Location sheet's planet type list, after the Starforged types. The type names are now in `lang/en.json`.
+
 ## [2.0.0](https://github.com/jendave/ancient-wonders/blob/main/CHANGELOG.md) (2026-12-16)
 
 * Remove deprecation warnings from macros.

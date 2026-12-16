@@ -6,10 +6,18 @@
  *   - ironswornLocationOracles:      the oracle buttons for the selected type
  *   - ironswornLocationKlassTable:   the table rolled by "random planet type" and First Look
  * With a system version that doesn't call these hooks, nothing happens.
+ *
+ * Nothing is added unless the world turns on the "Add planets to Location dialog" setting, which is off by default,
+ * so a world can use the compendiums with the system's own planet list.
  */
 import { PLANET_EXTRAS, PLANET_TYPES, PLANETARY_CLASS_TABLE } from "./planets.js";
 
-const ORACLE_PACK = "Compendium.ancient-wonders.ancientwondersoracles.RollTable";
+const MODULE_ID = "ancient-wonders";
+const SYSTEM_ID = "foundry-ironsworn";
+const ORACLE_PACK = `Compendium.${MODULE_ID}.ancientwondersoracles.RollTable`;
+
+/** The world setting that adds the Ancient Wonders planet types and oracles to the location sheet. */
+export const LOCATION_PLANETS_SETTING = "locationPlanets";
 
 /**
  * The UUID of a table in the Ancient Wonders Oracles compendium
@@ -50,23 +58,23 @@ export function toOracleSpec(button, region) {
 }
 
 /**
- * Add the Ancient Wonders planet types to the planet type list, sorted by name
+ * Add the Ancient Wonders planet types to the end of the planet type list, sorted by name, under an "Ancient Wonders"
+ * heading. The system lists grouped types after its own, so the existing entries keep their order.
  * @param {object} data
  * @param {string} data.subtype     The location subtype
  * @param {object[]} data.options   The type options; changed in place
  */
 export function addPlanetTypes({ subtype, options }) {
 	if (subtype !== "planet") return;
-	for (const type of PLANET_TYPES) {
-		if (options.some((o) => o.value === type.value)) continue;
-		options.push({
-			value: type.value,
-			label: type.label,
-			img: planetImage(type.image),
-			...(type.names ? { nameTable: tableUuid(type.names) } : {})
-		});
-	}
-	options.sort((a, b) => a.label.localeCompare(b.label));
+	const group = game.i18n.localize("ANCIENT_WONDERS.LOCATION.Group");
+	const added = PLANET_TYPES.filter((type) => !options.some((o) => o.value === type.value)).map((type) => ({
+		value: type.value,
+		label: game.i18n.localize(type.label),
+		group,
+		img: planetImage(type.image),
+		...(type.names ? { nameTable: tableUuid(type.names) } : {})
+	}));
+	options.push(...added.sort((a, b) => a.label.localeCompare(b.label)));
 }
 
 /**
@@ -106,12 +114,30 @@ export function usePlanetaryClassTable(data) {
 	if (data.subtype === "planet") data.table = tableUuid(PLANETARY_CLASS_TABLE);
 }
 
+/**
+ * Register the "Add planets to Location dialog" setting. Changing it reloads the world, since the sheet only asks for
+ * its planet types when it is built.
+ */
+export function registerLocationPlanetsSetting() {
+	game.settings.register(MODULE_ID, LOCATION_PLANETS_SETTING, {
+		name: "ANCIENT_WONDERS.SETTINGS.LocationPlanets.Name",
+		hint: "ANCIENT_WONDERS.SETTINGS.LocationPlanets.Hint",
+		scope: "world",
+		config: true,
+		type: Boolean,
+		default: false,
+		requiresReload: true
+	});
+}
+
 // The game (and its system) only exist once Foundry starts, after module scripts are loaded, so check in "init".
 // On other systems nothing is registered; on older Ironsworn versions the hooks are never called. Either way the
 // module stays silent.
 if (globalThis.Hooks) {
 	Hooks.once("init", () => {
-		if (game.system?.id !== "foundry-ironsworn") return;
+		if (game.system?.id !== SYSTEM_ID) return;
+		registerLocationPlanetsSetting();
+		if (!game.settings.get(MODULE_ID, LOCATION_PLANETS_SETTING)) return;
 		Hooks.on("ironswornLocationKlassOptions", addPlanetTypes);
 		Hooks.on("ironswornLocationOracles", addPlanetOracles);
 		Hooks.on("ironswornLocationKlassTable", usePlanetaryClassTable);

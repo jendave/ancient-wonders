@@ -75,7 +75,9 @@ Macros for the expansion can be found in the `Ancient Wonders Macros` compendium
 
 ### Ancient Wonders Planets on the Location Sheet
 
-When you create a Location actor and set its type to `Planet`, the planet type list includes the Ancient Wonders worlds:
+Turn this on with the `Add planets to Location dialog` game setting (Game Settings → Configure Settings → Ancient Wonders). It is off by default, so the compendiums can be used without changing the system's planet list. Changing it reloads the world. While it is off, none of the changes below are made.
+
+With the setting on, when you create a Location actor and set its type to `Planet`, the planet type list includes the Ancient Wonders worlds, listed under an `Ancient Wonders` heading after the Starforged types:
 
 * Anomalous, Chemical, Crystalline, Karst, Living, Metallic and Tidally-Locked Worlds
 * Ecumenopolis, Kintsugi World and Quarry World (megastructure worlds)
@@ -96,7 +98,7 @@ The `Scenes` compendium contains a sample scene for a `Simple Sector Map`. If ma
 
 The /assets/scenes folder contains a scene background for a planetary system. It contains orbits and a marker of the sun's location.
 
-![scene background](https://github.com/jendave/ancient-wonders/blob/main/assets/scenes/planetary_system.webp?raw=true)
+![Scene background](https://github.com/jendave/ancient-wonders/blob/main/assets/scenes/planetary_system.webp?raw=true)
 
 In the scene configuration dialog, set the grid to the following settings:
 

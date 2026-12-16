@@ -13,7 +13,12 @@ import { readdirSync, readFileSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { PLANET_EXTRAS, PLANET_TYPES, PLANETARY_CLASS_TABLE } from "../scripts/planets.js";
-import { addPlanetOracles, addPlanetTypes, usePlanetaryClassTable } from "../scripts/ancient-wonders.js";
+import {
+	addPlanetOracles,
+	addPlanetTypes,
+	LOCATION_PLANETS_SETTING,
+	usePlanetaryClassTable
+} from "../scripts/ancient-wonders.js";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const packDir = path.join(root, "json-packs", "ancient-wonders-oracles");
@@ -70,10 +75,33 @@ for (const type of PLANET_TYPES) {
 	}
 }
 
+// The labels and the group heading are lang/en.json keys, localized when the sheet asks for its types.
+const lang = JSON.parse(readFileSync(path.join(root, "lang", "en.json"), "utf8"));
+const translate = (key) => key.split(".").reduce((node, part) => node?.[part], lang);
+for (const type of PLANET_TYPES) {
+	if (typeof translate(type.label) !== "string") {
+		errors.push(`${type.value}: label ${type.label} is not in lang/en.json`);
+	}
+}
+if (typeof translate("ANCIENT_WONDERS.LOCATION.Group") !== "string") {
+	errors.push("lang/en.json: ANCIENT_WONDERS.LOCATION.Group is missing");
+}
+globalThis.game = { i18n: { localize: (key) => translate(key) ?? key } };
+
 // The hooks, run the way the location sheet runs them.
 const options = STANDARD.map((value) => ({ value, label: `${value} world` }));
 addPlanetTypes({ subtype: "planet", options });
 if (options.length !== STANDARD.length + PLANET_TYPES.length) errors.push("hook: planet types were not added");
+if (options.slice(0, STANDARD.length).some((option, i) => option.value !== STANDARD[i])) {
+	errors.push("hook: the system's planet types were reordered");
+}
+const added = options.slice(STANDARD.length);
+if (added.some((option) => option.group !== "Ancient Wonders" || option.label.startsWith("ANCIENT_WONDERS."))) {
+	errors.push("hook: an added type has no \"Ancient Wonders\" group or an unlocalized label");
+}
+if (added.some((option, i) => i && added[i - 1].label.localeCompare(option.label) > 0)) {
+	errors.push("hook: the added types are not sorted by name");
+}
 addPlanetTypes({ subtype: "planet", options });
 if (options.length !== STANDARD.length + PLANET_TYPES.length) errors.push("hook: planet types were added twice");
 
@@ -99,6 +127,65 @@ if (!random.table.endsWith(PLANETARY_CLASS_TABLE)) errors.push("hook: random pla
 const settlement = { subtype: "settlement", table: "x" };
 usePlanetaryClassTable(settlement);
 if (settlement.table !== "x") errors.push("hook: changed the table for a non-planet location");
+
+// The "Add planets to Location dialog" setting: off by default, localized, and the only way the hooks get added.
+const manifest = JSON.parse(readFileSync(path.join(root, "module.json"), "utf8"));
+if (!manifest.languages?.some((l) => l.lang === "en" && l.path === "lang/en.json")) {
+	errors.push("module.json: lang/en.json is not listed under languages");
+}
+for (const key of ["Name", "Hint"]) {
+	if (!lang.ANCIENT_WONDERS?.SETTINGS?.LocationPlanets?.[key]) {
+		errors.push(`lang/en.json: ANCIENT_WONDERS.SETTINGS.LocationPlanets.${key} is missing`);
+	}
+}
+
+/** Load the script under a system with the setting as given, and list what it registered. */
+async function registration(systemId, enabled) {
+	const registered = [];
+	const settings = [];
+	let init;
+	globalThis.Hooks = {
+		once: (name, fn) => {
+			registered.push(`once:${name}`);
+			init = fn;
+		},
+		on: (name) => registered.push(`on:${name}`)
+	};
+	globalThis.game = {
+		system: { id: systemId },
+		settings: {
+			register: (namespace, key, config) => settings.push({ namespace, key, ...config }),
+			get: (namespace, key) => namespace === "ancient-wonders" && key === LOCATION_PLANETS_SETTING && enabled
+		}
+	};
+	await import(`../scripts/ancient-wonders.js?${systemId}-${enabled}`);
+	init();
+	delete globalThis.Hooks;
+	delete globalThis.game;
+	return { registered, settings };
+}
+
+const off = await registration("foundry-ironsworn", false);
+const [setting] = off.settings;
+if (off.settings.length !== 1 || setting.key !== LOCATION_PLANETS_SETTING || setting.default !== false
+	|| setting.type !== Boolean || setting.scope !== "world" || !setting.config) {
+	errors.push("setting: not registered as a world Boolean that is off by default");
+}
+for (const key of ["name", "hint"]) {
+	const label = setting?.[key] ?? "";
+	const value = label.split(".").reduce((node, part) => node?.[part], lang);
+	if (typeof value !== "string") errors.push(`setting: ${key} ${label} is not in lang/en.json`);
+}
+if (off.registered.join() !== "once:init") errors.push("setting off: the location hooks were registered");
+const on = await registration("foundry-ironsworn", true);
+const expected = ["ironswornLocationKlassOptions", "ironswornLocationOracles", "ironswornLocationKlassTable"];
+if (on.registered.join() !== ["once:init", ...expected.map((name) => `on:${name}`)].join()) {
+	errors.push("setting on: the location hooks were not all registered");
+}
+const other = await registration("sfrpg", true);
+if (other.registered.join() !== "once:init" || other.settings.length) {
+	errors.push("another system: a setting or hook was registered");
+}
 
 if (errors.length) {
 	console.error(`Planet data is invalid:\n  - ${errors.join("\n  - ")}`);

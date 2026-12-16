@@ -1,0 +1,25 @@
+{
+  "ANCIENT_WONDERS": {
+    "SETTINGS": {
+      "LocationPlanets": {
+        "Name": "Add planets to Location dialog",
+        "Hint": "Add the Ancient Wonders world types to the planet types of Location actors, each with its own oracles, add the extra Ancient Wonders oracles to the Starforged planet types, and roll the Ancient Wonders Planetary Class table for a random planet type. Requires a version of the Ironsworn & Starforged system with location sheet extensions."
+      }
+    },
+    "LOCATION": {
+      "Group": "Ancient Wonders",
+      "TYPE": {
+        "anomalous": "Anomalous World",
+        "chemical": "Chemical World",
+        "crystalline": "Crystalline World",
+        "ecumenopolis": "Ecumenopolis",
+        "karst": "Karst World",
+        "kintsugi": "Kintsugi World",
+        "living": "Living World",
+        "metallic": "Metallic World",
+        "quarry": "Quarry World",
+        "tidally-locked": "Tidally-Locked World"
+      }
+    }
+  }
+}

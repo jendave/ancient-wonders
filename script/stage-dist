@@ -11,6 +11,7 @@ mkdir -p dist
 cp module.json dist/
 cp -R assets dist/
 cp -R scripts dist/
+cp -R lang dist/
 
 # Optional files/directories — copy each only if present.
 for item in docs README.md CHANGELOG.md LICENSE LICENSE-Oracles; do
