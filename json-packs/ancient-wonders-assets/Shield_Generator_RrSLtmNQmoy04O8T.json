@@ -52,8 +52,7 @@
   "img": "modules/ancient-wonders/assets/beams-aura.svg",
   "effects": [],
   "ownership": {
-    "default": 0,
-    "MmM06BuCrG9h1GLg": 3
+    "default": 0
   },
   "flags": {
     "foundry-ironsworn": {
@@ -70,7 +69,7 @@
     "systemVersion": "1.25.3",
     "createdTime": 1747108912990,
     "modifiedTime": 1764468612835,
-    "lastModifiedBy": "MmM06BuCrG9h1GLg",
+    "lastModifiedBy": null,
     "exportSource": null
   },
   "_id": "RrSLtmNQmoy04O8T",

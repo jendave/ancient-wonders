@@ -2,6 +2,10 @@
 
 [Ancient Wonders for FoundryVTT](https://foundryvtt.com/packages/ancient-wonders)
 
+## [2.0.2](https://github.com/jendave/ancient-wonders/blob/main/CHANGELOG.md) (2026-12-17)
+
+* Removed the exporting user's id from the ownership and last-modified fields of every compendium entry. `npm run validate` now rejects them.
+
 ## [2.0.1](https://github.com/jendave/ancient-wonders/blob/main/CHANGELOG.md) (2026-12-16)
 
 * Add the "Add planets to Location dialog" game setting, off by default. The Ancient Wonders planet types, the extra oracles on the Starforged planet types and the Planetary Class random type roll are only added to the Location sheet while it is on.

@@ -20,7 +20,7 @@
         "systemVersion": null,
         "createdTime": null,
         "modifiedTime": 1763695303683,
-        "lastModifiedBy": "MmM06BuCrG9h1GLg",
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -47,7 +47,7 @@
         "systemVersion": null,
         "createdTime": null,
         "modifiedTime": 1763695318593,
-        "lastModifiedBy": "MmM06BuCrG9h1GLg",
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -65,8 +65,7 @@
   "replacement": true,
   "displayRoll": true,
   "ownership": {
-    "default": 0,
-    "MmM06BuCrG9h1GLg": 3
+    "default": 0
   },
   "flags": {},
   "_stats": {
@@ -77,7 +76,7 @@
     "systemVersion": "1.25.2",
     "createdTime": 1746413854523,
     "modifiedTime": 1763695330564,
-    "lastModifiedBy": "MmM06BuCrG9h1GLg",
+    "lastModifiedBy": null,
     "exportSource": null
   },
   "_key": "!tables!ETAZxBNZlSl3L4lQ"

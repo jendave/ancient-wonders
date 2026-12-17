@@ -20,7 +20,7 @@
         "systemVersion": null,
         "createdTime": null,
         "modifiedTime": 1763686122332,
-        "lastModifiedBy": "MmM06BuCrG9h1GLg",
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -46,7 +46,7 @@
         "systemVersion": null,
         "createdTime": null,
         "modifiedTime": 1763686122332,
-        "lastModifiedBy": "MmM06BuCrG9h1GLg",
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -72,7 +72,7 @@
         "systemVersion": null,
         "createdTime": null,
         "modifiedTime": 1763686122332,
-        "lastModifiedBy": "MmM06BuCrG9h1GLg",
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -98,7 +98,7 @@
         "systemVersion": null,
         "createdTime": null,
         "modifiedTime": 1763686122332,
-        "lastModifiedBy": "MmM06BuCrG9h1GLg",
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -124,7 +124,7 @@
         "systemVersion": null,
         "createdTime": null,
         "modifiedTime": 1763686122332,
-        "lastModifiedBy": "MmM06BuCrG9h1GLg",
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -150,7 +150,7 @@
         "systemVersion": null,
         "createdTime": null,
         "modifiedTime": 1763686122332,
-        "lastModifiedBy": "MmM06BuCrG9h1GLg",
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -167,8 +167,7 @@
   "replacement": true,
   "displayRoll": true,
   "ownership": {
-    "default": 0,
-    "MmM06BuCrG9h1GLg": 3
+    "default": 0
   },
   "flags": {},
   "_stats": {
@@ -179,7 +178,7 @@
     "systemVersion": "1.25.1",
     "createdTime": 1745457524452,
     "modifiedTime": 1763686152696,
-    "lastModifiedBy": "MmM06BuCrG9h1GLg",
+    "lastModifiedBy": null,
     "exportSource": null
   },
   "_key": "!tables!F4hR8ZYEAbZ0Byrz"

@@ -59,14 +59,13 @@
     "systemVersion": "1.25.7",
     "createdTime": 1746478144545,
     "modifiedTime": 1769129010421,
-    "lastModifiedBy": "MmM06BuCrG9h1GLg",
+    "lastModifiedBy": null,
     "exportSource": null
   },
   "_id": "Gv36rhgBj5CoiZ9g",
   "sort": 100000,
   "ownership": {
-    "default": 0,
-    "MmM06BuCrG9h1GLg": 3
+    "default": 0
   },
   "_key": "!items!Gv36rhgBj5CoiZ9g"
 }

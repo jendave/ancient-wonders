@@ -52,8 +52,7 @@
   "img": "modules/ancient-wonders/assets/implosion.svg",
   "effects": [],
   "ownership": {
-    "default": 0,
-    "MmM06BuCrG9h1GLg": 3
+    "default": 0
   },
   "flags": {
     "foundry-ironsworn": {
@@ -70,7 +69,7 @@
     "systemVersion": "1.25.3",
     "createdTime": 1747107664604,
     "modifiedTime": 1764468467679,
-    "lastModifiedBy": "MmM06BuCrG9h1GLg",
+    "lastModifiedBy": null,
     "exportSource": null
   },
   "_id": "G6cJdMhRy1YJRb5J",

@@ -7,9 +7,7 @@
   "command": "// Module macro code by David Hudson and licensed for use under the CC BY-NC-SA 4.0.\n\nasync function printMessage(message) {\n    let chatData = { content: message };\n    // v14 replaced roll modes with message modes; v13 only has the roll mode API.\n    if (ChatMessage.applyMode) ChatMessage.applyMode(chatData);\n    else ChatMessage.applyRollMode(chatData, game.settings.get(\"core\", \"rollMode\"));\n    ChatMessage.create(chatData, {})\n};\n\nasync function rollOracle(tableID, lowerCase = true) {\n    let table = await fromUuid(tableID);\n    let roll = await table.roll();\n    let result = roll.results[0].description;\n\n    if (result.startsWith(\"@Compendium\")) {\n        table = await fromUuid(result.slice(1).replace(\"[\", \".\").split(\"]\")[0]);\n        roll = await table.roll();\n        result = roll.results[0].description;\n    }\n\n    if (result == \"Roll twice\") {\n        let results = [\"Roll twice\", \"Roll twice\"];\n        for (let index = 0; index < results.length; index++) {\n            let element = results[index];\n            do {\n                const table = await fromUuid(tableID);\n                let roll = await table.roll();\n                element = roll.results[0].description.toLowerCase();\n            } while (element == \"roll twice\");\n            results[index] = element;\n        };\n        result = results[0] + \" and \" + results[1];\n    }\n    return lowerCase ? result.toLowerCase() : result;\n};\n\nlet title = \"<h3><strong>Oracle Quest - Sentry Array</strong></h3>\";\nlet message = \"A \" + await rollOracle(\"Compendium.ancient-wonders.ancientwondersoracles.RollTable.165pYBMpRkAewRXO\") + \" faction has recently discovered that a rival group has begun to \" + await rollOracle(\"Compendium.ancient-wonders.ancientwondersoracles.RollTable.b347a87fb81a3abb\") + \" \" + await rollOracle(\"Compendium.ancient-wonders.ancientwondersoracles.RollTable.0c5ce82c7adbb4e2\") + \" to undermine their current \" + await rollOracle(\"Compendium.ancient-wonders.ancientwondersoracles.RollTable.HZoMadnh4SLozBOv\") + \" project. The faction is now seeking an experienced delver to explore a nearby sentry array and use its systems to obtain information that will help thwart their rival's efforts. How will the rival's actions undermine this faction's project? What information could you get that will help prevent this from happening?\"\n\n// Print the message\nprintMessage(title + message);",
   "folder": null,
   "ownership": {
-    "default": 0,
-    "mrx6ioSDzeIA0D08": 3,
-    "MmM06BuCrG9h1GLg": 3
+    "default": 0
   },
   "flags": {
     "core": {}
@@ -22,7 +20,7 @@
     "systemVersion": "1.25.3",
     "createdTime": 1747515877295,
     "modifiedTime": 1747787447158,
-    "lastModifiedBy": "MmM06BuCrG9h1GLg",
+    "lastModifiedBy": null,
     "exportSource": null
   },
   "_id": "gH8jBKDJHvfa2wui",

@@ -105,12 +105,11 @@
     "systemVersion": "1.25.2",
     "createdTime": 1746578401604,
     "modifiedTime": 1746578401604,
-    "lastModifiedBy": "MmM06BuCrG9h1GLg",
+    "lastModifiedBy": null,
     "exportSource": null
   },
   "ownership": {
-    "default": 0,
-    "MmM06BuCrG9h1GLg": 3
+    "default": 0
   },
   "_id": "tWfyDdqIuAz6CN0L",
   "sort": 0,

@@ -67,8 +67,7 @@
   "folder": "X7RxSy2B4ga5AKKj",
   "sort": 100000,
   "ownership": {
-    "default": 0,
-    "MmM06BuCrG9h1GLg": 3
+    "default": 0
   },
   "flags": {},
   "_stats": {
@@ -79,7 +78,7 @@
     "systemVersion": "1.25.2",
     "createdTime": 1746472622697,
     "modifiedTime": 1746476664729,
-    "lastModifiedBy": "MmM06BuCrG9h1GLg",
+    "lastModifiedBy": null,
     "exportSource": null
   },
   "_key": "!items!fvxIsI6u73hkrK6J"

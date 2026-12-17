@@ -108,12 +108,11 @@
     "systemVersion": "1.26.0",
     "createdTime": 1772131237105,
     "modifiedTime": 1772131237105,
-    "lastModifiedBy": "MmM06BuCrG9h1GLg"
+    "lastModifiedBy": null
   },
   "navName": "",
   "ownership": {
-    "default": 0,
-    "MmM06BuCrG9h1GLg": 3
+    "default": 0
   },
   "navOrder": 0,
   "_id": "fOPEdq5MTTPtrS8C",

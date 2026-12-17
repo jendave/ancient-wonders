@@ -45,8 +45,7 @@
   "img": "modules/ancient-wonders/assets/laserburn.svg",
   "effects": [],
   "ownership": {
-    "default": 0,
-    "MmM06BuCrG9h1GLg": 3
+    "default": 0
   },
   "flags": {
     "foundry-ironsworn": {
@@ -63,7 +62,7 @@
     "systemVersion": "1.25.3",
     "createdTime": 1747109232566,
     "modifiedTime": 1764468624943,
-    "lastModifiedBy": "MmM06BuCrG9h1GLg",
+    "lastModifiedBy": null,
     "exportSource": null
   },
   "_id": "wlM93bcdQRSvGbho",

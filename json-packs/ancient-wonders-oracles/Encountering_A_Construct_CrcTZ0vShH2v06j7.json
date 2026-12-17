@@ -141,8 +141,7 @@
   "folder": "J715TeOdqxPDq33D",
   "sort": 100000,
   "ownership": {
-    "default": 0,
-    "MmM06BuCrG9h1GLg": 3
+    "default": 0
   },
   "flags": {},
   "_stats": {
@@ -153,7 +152,7 @@
     "systemVersion": "1.25.2",
     "createdTime": 1746413854523,
     "modifiedTime": 1746413854523,
-    "lastModifiedBy": "MmM06BuCrG9h1GLg",
+    "lastModifiedBy": null,
     "exportSource": null
   },
   "_key": "!tables!CrcTZ0vShH2v06j7"

@@ -2625,12 +2625,11 @@
     "systemVersion": "1.25.1",
     "createdTime": 1743222361553,
     "modifiedTime": 1743222361553,
-    "lastModifiedBy": "MmM06BuCrG9h1GLg",
+    "lastModifiedBy": null,
     "exportSource": null
   },
   "ownership": {
-    "default": 0,
-    "MmM06BuCrG9h1GLg": 3
+    "default": 0
   },
   "_key": "!tables!0c5ce82c7adbb4e2"
 }

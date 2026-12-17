@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 /**
- * Check scripts/planets.js against the compendium sources and the location sheet hooks in scripts/ancient-wonders.js.
+ * Check scripts/planets.js against the compendium sources and the location sheet hooks in scripts/ancient-wonders.js,
+ * and that no compendium source carries a user id from the world it was exported from.
  * Run by `npm run build`, and on its own with `npm run validate`.
  *
  *   - every table id exists in json-packs/ancient-wonders-oracles
@@ -72,6 +73,22 @@ const classText = classTable.results.map((r) => String(r.description ?? r.text ?
 for (const type of PLANET_TYPES) {
 	if (!classText.includes(type.value) && !["ecumenopolis", "kintsugi", "quarry"].includes(type.value)) {
 		errors.push(`${type.value}: not in the Planetary Class table, so it can't be rolled as a random type`);
+	}
+}
+
+// No pack source may carry a user id from the world it was exported from.
+const personalIds = (node, where) => {
+	if (Array.isArray(node)) return node.forEach((child) => personalIds(child, where));
+	if (!node || typeof node !== "object") return;
+	const users = Object.keys(node.ownership ?? {}).filter((key) => key !== "default");
+	if (users.length) errors.push(`${where}: ownership names user ${users.join(", ")}; keep only "default"`);
+	if (node._stats?.lastModifiedBy) errors.push(`${where}: _stats.lastModifiedBy is ${node._stats.lastModifiedBy}`);
+	Object.values(node).forEach((value) => personalIds(value, where));
+};
+for (const dir of readdirSync(path.join(root, "json-packs"))) {
+	const packPath = path.join(root, "json-packs", dir);
+	for (const file of readdirSync(packPath, { recursive: true }).filter((f) => String(f).endsWith(".json"))) {
+		personalIds(JSON.parse(readFileSync(path.join(packPath, file), "utf8")), `json-packs/${dir}/${file}`);
 	}
 }
 

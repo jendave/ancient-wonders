@@ -7,9 +7,7 @@
   "command": "// Module macro code by David Hudson and licensed for use under the CC BY-NC-SA 4.0.\n\nasync function printMessage(message) {\n    let chatData = { content: message };\n    // v14 replaced roll modes with message modes; v13 only has the roll mode API.\n    if (ChatMessage.applyMode) ChatMessage.applyMode(chatData);\n    else ChatMessage.applyRollMode(chatData, game.settings.get(\"core\", \"rollMode\"));\n    ChatMessage.create(chatData, {})\n};\n\nasync function rollOracle(tableID, lowerCase = true) {\n    let table = await fromUuid(tableID);\n    let roll = await table.roll();\n    let result = roll.results[0].description;\n\n    if (result.startsWith(\"@Compendium\")) {\n        table = await fromUuid(result.slice(1).replace(\"[\", \".\").split(\"]\")[0]);\n        roll = await table.roll();\n        result = roll.results[0].description;\n    }\n\n    if (result == \"Roll twice\") {\n        let results = [\"Roll twice\", \"Roll twice\"];\n        for (let index = 0; index < results.length; index++) {\n            let element = results[index];\n            do {\n                const table = await fromUuid(tableID);\n                let roll = await table.roll();\n                element = roll.results[0].description.toLowerCase();\n            } while (element == \"roll twice\");\n            results[index] = element;\n        };\n        result = results[0] + \" and \" + results[1];\n    }\n    return lowerCase ? result.toLowerCase() : result;\n};\n\nlet title = \"<h3><strong>Oracle Quest - Planetary Defenses</strong></h3>\";\nlet message = \"After initially reaching the planet without incident, a \" + await rollOracle(\"Compendium.ancient-wonders.ancientwondersoracles.RollTable.mEWovsWhwKc4EYn4\") + \" settlement transporting a group of \" + await rollOracle(\"Compendium.ancient-wonders.ancientwondersoracles.RollTable.3hsqYaXgMPJkGgvA\") + \" in search of \" + await rollOracle(\"Compendium.ancient-wonders.ancientwondersoracles.RollTable.e2bae1632870e2d2\") + \" \" + await rollOracle(\"Compendium.ancient-wonders.ancientwondersoracles.RollTable.TfBWJ7oJW2ASVapV\") + \" has become trapped upon the megastructure's surface following its sudden and unexpected reactivation. The once-silent shield now seals them in, cutting off communication and escape routes, leaving only fragments of their last transmissions. Now they require a rescue expedition before their supplies or resolve run out. What was the reason for their initial expedition? Who - or what - caused the shield to reactivate?\"\n\n// Print the message\nprintMessage(title + message);",
   "folder": null,
   "ownership": {
-    "default": 0,
-    "mrx6ioSDzeIA0D08": 3,
-    "MmM06BuCrG9h1GLg": 3
+    "default": 0
   },
   "flags": {
     "core": {}
@@ -22,7 +20,7 @@
     "systemVersion": "1.25.3",
     "createdTime": 1747515870921,
     "modifiedTime": 1763705018515,
-    "lastModifiedBy": "MmM06BuCrG9h1GLg",
+    "lastModifiedBy": null,
     "exportSource": null
   },
   "_id": "Ckp54PQRVoprujbH",

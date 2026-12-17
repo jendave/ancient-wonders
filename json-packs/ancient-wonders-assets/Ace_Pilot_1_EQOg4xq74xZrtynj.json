@@ -62,8 +62,7 @@
   "img": "modules/ancient-wonders/assets/astronaut-helmet.svg",
   "effects": [],
   "ownership": {
-    "default": 0,
-    "MmM06BuCrG9h1GLg": 3
+    "default": 0
   },
   "flags": {
     "foundry-ironsworn": {
@@ -80,7 +79,7 @@
     "systemVersion": "1.25.2",
     "createdTime": 1746689680722,
     "modifiedTime": 1764466553974,
-    "lastModifiedBy": "MmM06BuCrG9h1GLg",
+    "lastModifiedBy": null,
     "exportSource": {
       "worldId": "starforged-development",
       "uuid": null,

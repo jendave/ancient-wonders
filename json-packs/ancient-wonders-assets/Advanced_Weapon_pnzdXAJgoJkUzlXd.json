@@ -79,8 +79,7 @@
   "img": "modules/ancient-wonders/assets/bolter-gun.svg",
   "effects": [],
   "ownership": {
-    "default": 0,
-    "MmM06BuCrG9h1GLg": 3
+    "default": 0
   },
   "flags": {
     "foundry-ironsworn": {
@@ -97,7 +96,7 @@
     "systemVersion": "1.25.3",
     "createdTime": 1747034464925,
     "modifiedTime": 1764468216799,
-    "lastModifiedBy": "MmM06BuCrG9h1GLg",
+    "lastModifiedBy": null,
     "exportSource": null
   },
   "_id": "pnzdXAJgoJkUzlXd",

@@ -70,8 +70,7 @@
   "img": "modules/ancient-wonders/assets/jetpack.svg",
   "effects": [],
   "ownership": {
-    "default": 0,
-    "MmM06BuCrG9h1GLg": 3
+    "default": 0
   },
   "flags": {
     "foundry-ironsworn": {
@@ -88,7 +87,7 @@
     "systemVersion": "1.25.3",
     "createdTime": 1747108435332,
     "modifiedTime": 1764468479370,
-    "lastModifiedBy": "MmM06BuCrG9h1GLg",
+    "lastModifiedBy": null,
     "exportSource": null
   },
   "_id": "Y97mwsiNjvPTNyt4",

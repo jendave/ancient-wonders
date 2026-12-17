@@ -193,8 +193,7 @@
   "replacement": true,
   "displayRoll": true,
   "ownership": {
-    "default": 0,
-    "MmM06BuCrG9h1GLg": 3
+    "default": 0
   },
   "flags": {},
   "_stats": {
@@ -205,7 +204,7 @@
     "systemVersion": "1.25.1",
     "createdTime": 1745184114774,
     "modifiedTime": 1745184114774,
-    "lastModifiedBy": "MmM06BuCrG9h1GLg",
+    "lastModifiedBy": null,
     "exportSource": null
   },
   "_key": "!tables!C3ISGcapV63hS2Lv"

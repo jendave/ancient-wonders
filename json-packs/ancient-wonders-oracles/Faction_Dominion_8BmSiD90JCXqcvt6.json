@@ -647,12 +647,11 @@
     "systemVersion": "1.25.3",
     "createdTime": 1747345315359,
     "modifiedTime": 1747345322303,
-    "lastModifiedBy": "MmM06BuCrG9h1GLg",
+    "lastModifiedBy": null,
     "exportSource": null
   },
   "ownership": {
-    "default": 0,
-    "MmM06BuCrG9h1GLg": 3
+    "default": 0
   },
   "_id": "8BmSiD90JCXqcvt6",
   "sort": 0,
