@@ -46,8 +46,6 @@
   "effects": [],
   "flags": {
     "foundry-ironsworn": {
-      "dfid": "Starforged/Assets/Path/Ace",
-      "dsid": "asset:starforged/path/ace",
       "edit-mode": false
     }
   },

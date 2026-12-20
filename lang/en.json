@@ -3,7 +3,15 @@
     "SETTINGS": {
       "LocationPlanets": {
         "Name": "Add planets to Location dialog",
-        "Hint": "Add the Ancient Wonders world types to the planet types of Location actors, each with its own oracles, add the extra Ancient Wonders oracles to the Starforged planet types, and roll the Ancient Wonders Planetary Class table for a random planet type. Requires a version of the Ironsworn & Starforged system with location sheet extensions."
+        "Hint": "Add the Ancient Wonders planet types and oracles to the planet types of Starforged Location dialog."
+      },
+      "OracleTree": {
+        "Name": "Add oracles to the character sheet",
+        "Hint": "Add Ancient Wonders oracles to the end of the character sheet's Starforged oracle tree."
+      },
+      "BrowserCompendiums": {
+        "Name": "Add assets and moves to the character sheet",
+        "Hint": "Add the Ancient Wonders assets to character sheet's asset browser and moves to the move list. Turn off if using Custom folders."
       }
     },
     "LOCATION": {
@@ -20,6 +28,12 @@
         "quarry": "Quarry World",
         "tidally-locked": "Tidally-Locked World"
       }
+    },
+    "ORACLES": {
+      "Title": "Ancient Wonders"
+    },
+    "BROWSER": {
+      "Title": "Ancient Wonders"
     }
   }
 }

@@ -43,6 +43,15 @@ Open the `Ancient Wonders Oracles` compendium and copy the folders to the `Rolla
 
 Macros for the expansion can be found in the `Ancient Wonders Macros` compendium. Drag and drop any you need into the macro toolbar. Macros use the current `Roll Mode` when executed.
 
+### Ancient Wonders Oracles, Assets and Moves on the Character Sheet
+
+Two game settings, both off by default, put Ancient Wonders on the Ironsworn & Starforged character sheet without copying anything:
+
+* `Add oracles to the character sheet`: an `Ancient Wonders` folder at the end of the Starforged oracle tree, laid out like the `Ancient Wonders Oracles` compendium: Introduction, Solar Systems, Planets Expanded, Alien Megastructures, Alien Megacities, Denizens and Phenomena and Item Assets. The tables that copy rulebook oracles (such as Action, Theme and the Oracle Quest tables) are left out, since the tree already has them. The Starforged ruleset must be enabled.
+* `Add assets and moves to the character sheet`: the Ancient Wonders assets in the asset browser and the moves in the move list, in their Starforged sections, one category per compendium folder, such as `Ancient Wonders: Special Companion` or `Ancient Wonders: Making Camp`. Requires a version of the Ironsworn & Starforged system with compendium browser extensions.
+
+The Custom Oracles, Custom Assets and Custom Moves folders below still work, whether the settings are on or off; leave a setting off if you already copy those items there, or they will be listed twice.
+
 ### Ironsworn/Starforged Tip - Use Custom Folders to add Oracles, Assets and Moves to the Character Sheet
 
 * Use the following method to integrate the `Ancient Wonders Rolltables` into the character sheet.
@@ -108,6 +117,14 @@ In the scene configuration dialog, set the grid to the following settings:
 * Grid Size: 140
 * Grid Color: #ffffff
 * Grid Opacity: 0.35
+
+## Development
+
+* `npm test` runs the unit tests (Vitest).
+* `npm run validate` checks the planet data in `scripts/planets.js` against the oracle compendium, the module's settings and hooks, that no compendium source carries a user id, and that `scripts/oracle-tree-data.js` matches the oracle compendium.
+* `npm run oracle-tree` regenerates `scripts/oracle-tree-data.js` (the character sheet's Ancient Wonders oracle folder) from `json-packs/ancient-wonders-oracles`. Run it after adding, moving or renaming oracles.
+* `npm run build` validates, then assembles the module under `dist/` and compiles `json-packs/` into `dist/packs/`. Close Foundry first if it has the packs open.
+* `npm run check` runs the tests and the build, as CI does.
 
 ## Contact
 

@@ -1,7 +1,8 @@
 #!/usr/bin/env node
 /**
  * Check scripts/planets.js against the compendium sources and the location sheet hooks in scripts/ancient-wonders.js,
- * and that no compendium source carries a user id from the world it was exported from.
+ * that no compendium source carries a user id from the world it was exported from, and that the generated oracle tree
+ * (scripts/oracle-tree-data.js) matches the oracle pack.
  * Run by `npm run build`, and on its own with `npm run validate`.
  *
  *   - every table id exists in json-packs/ancient-wonders-oracles
@@ -183,15 +184,20 @@ async function registration(systemId, enabled) {
 }
 
 const off = await registration("foundry-ironsworn", false);
-const [setting] = off.settings;
-if (off.settings.length !== 1 || setting.key !== LOCATION_PLANETS_SETTING || setting.default !== false
-	|| setting.type !== Boolean || setting.scope !== "world" || !setting.config) {
-	errors.push("setting: not registered as a world Boolean that is off by default");
+// The location planets, oracle tree and browser settings, each a world Boolean that is off by default.
+const SETTINGS = [LOCATION_PLANETS_SETTING, "oracleTree", "browserCompendiums"];
+if (off.settings.map((s) => s.key).join() !== SETTINGS.join()) {
+	errors.push(`settings: registered ${off.settings.map((s) => s.key).join()}, expected ${SETTINGS.join()}`);
 }
-for (const key of ["name", "hint"]) {
-	const label = setting?.[key] ?? "";
-	const value = label.split(".").reduce((node, part) => node?.[part], lang);
-	if (typeof value !== "string") errors.push(`setting: ${key} ${label} is not in lang/en.json`);
+for (const setting of off.settings) {
+	if (setting.default !== false || setting.type !== Boolean || setting.scope !== "world" || !setting.config) {
+		errors.push(`setting ${setting.key}: not registered as a world Boolean that is off by default`);
+	}
+	for (const key of ["name", "hint"]) {
+		const label = setting[key] ?? "";
+		const value = label.split(".").reduce((node, part) => node?.[part], lang);
+		if (typeof value !== "string") errors.push(`setting ${setting.key}: ${key} ${label} is not in lang/en.json`);
+	}
 }
 if (off.registered.join() !== "once:init") errors.push("setting off: the location hooks were registered");
 const on = await registration("foundry-ironsworn", true);
@@ -202,6 +208,12 @@ if (on.registered.join() !== ["once:init", ...expected.map((name) => `on:${name}
 const other = await registration("sfrpg", true);
 if (other.registered.join() !== "once:init" || other.settings.length) {
 	errors.push("another system: a setting or hook was registered");
+}
+
+// The oracle tree data is generated from the oracle pack, so it has to match the pack as it is now.
+const { buildOracleTree, renderOracleTree, OUTPUT } = await import("./build-oracle-tree.mjs");
+if (readFileSync(path.join(root, OUTPUT), "utf8") !== renderOracleTree(buildOracleTree(root))) {
+	errors.push(`${OUTPUT} is out of date with the oracle pack; run npm run oracle-tree`);
 }
 
 if (errors.length) {

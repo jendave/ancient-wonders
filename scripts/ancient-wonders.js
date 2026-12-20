@@ -9,7 +9,12 @@
  *
  * Nothing is added unless the world turns on the "Add planets to Location dialog" setting, which is off by default,
  * so a world can use the compendiums with the system's own planet list.
+ *
+ * Also the entry point for the oracle tree (oracle-tree.js) and the character sheet's browsers
+ * (browser-compendiums.js), each behind its own setting.
  */
+import { initBrowserCompendiums } from "./browser-compendiums.js";
+import { initOracleTree } from "./oracle-tree.js";
 import { PLANET_EXTRAS, PLANET_TYPES, PLANETARY_CLASS_TABLE } from "./planets.js";
 
 const MODULE_ID = "ancient-wonders";
@@ -137,6 +142,8 @@ if (globalThis.Hooks) {
 	Hooks.once("init", () => {
 		if (game.system?.id !== SYSTEM_ID) return;
 		registerLocationPlanetsSetting();
+		initOracleTree();
+		initBrowserCompendiums();
 		if (!game.settings.get(MODULE_ID, LOCATION_PLANETS_SETTING)) return;
 		Hooks.on("ironswornLocationKlassOptions", addPlanetTypes);
 		Hooks.on("ironswornLocationOracles", addPlanetOracles);

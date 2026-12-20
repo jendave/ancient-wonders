@@ -70,8 +70,6 @@
   },
   "flags": {
     "foundry-ironsworn": {
-      "dfid": "Starforged/Assets/Companion/Banshee",
-      "dsid": "asset:starforged/companion/banshee",
       "edit-mode": false
     }
   },

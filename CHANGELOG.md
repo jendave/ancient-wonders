@@ -2,9 +2,14 @@
 
 [Ancient Wonders for FoundryVTT](https://foundryvtt.com/packages/ancient-wonders)
 
-## [2.0.2](https://github.com/jendave/ancient-wonders/blob/main/CHANGELOG.md) (2026-12-17)
+## [2.1.0](https://github.com/jendave/ancient-wonders/blob/main/CHANGELOG.md) (2026-12-19)
 
+* Add the `Add oracles to the character sheet` game setting, off by default: an `Ancient Wonders` folder at the end of the character sheet's Starforged oracle tree, laid out like the Ancient Wonders Rolltables compendium. The tables that copy rulebook oracles are left out.
+* Add the `Add assets and moves to the character sheet` game setting, off by default: the Ancient Wonders assets and moves are listed in the character sheet's asset browser and move list, one category per compendium folder, without copying them into the Custom Assets and Custom Moves folders (which still work). Requires a version of the Ironsworn & Starforged system with compendium browser extensions.
+* Removed the Datasworn ids the assets had copied from the Starforged Banshee and Ace assets.
+* Added unit tests (Vitest) and a CI workflow that runs them and the build on every push and pull request.
 * Removed the exporting user's id from the ownership and last-modified fields of every compendium entry. `npm run validate` now rejects them.
+* Gave the move folders colors matching the rulebook move categories, so their move list categories have colored borders.
 
 ## [2.0.1](https://github.com/jendave/ancient-wonders/blob/main/CHANGELOG.md) (2026-12-16)
 

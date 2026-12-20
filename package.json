@@ -7,11 +7,16 @@
   "scripts": {
     "clean": "rm -rf dist",
     "validate": "node script/validate-planets.mjs",
+    "oracle-tree": "node script/build-oracle-tree.mjs",
     "build": "npm run clean && npm run validate && script/stage-dist && script/build-packs",
     "pack": "script/build-packs",
-    "unpack": "script/extract-packs"
+    "unpack": "script/extract-packs",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "check": "npm run test && npm run build"
   },
   "devDependencies": {
-    "@foundryvtt/foundryvtt-cli": "^3.0.4"
+    "@foundryvtt/foundryvtt-cli": "^3.0.4",
+    "vitest": "^5.1.2"
   }
 }
