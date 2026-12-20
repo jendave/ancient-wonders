@@ -10,7 +10,7 @@
         "Hint": "Add Ancient Wonders oracles to the end of the character sheet's Starforged oracle tree."
       },
       "BrowserCompendiums": {
-        "Name": "Add assets and moves to the character sheet",
+        "Name": "Add resources to the character sheet",
         "Hint": "Add the Ancient Wonders assets to character sheet's asset browser and moves to the move list. Turn off if using Custom folders."
       }
     },
