@@ -6,11 +6,12 @@
   "type": "module",
   "scripts": {
     "clean": "rm -rf dist",
-    "validate": "node script/validate-planets.mjs",
+    "validate": "node script/validate-planets.mjs && node script/normalize-packs.mjs --check",
     "oracle-tree": "node script/build-oracle-tree.mjs",
     "build": "npm run clean && npm run validate && script/stage-dist && script/build-packs",
     "pack": "script/build-packs",
-    "unpack": "script/extract-packs",
+    "unpack": "script/extract-packs && npm run normalize",
+    "normalize": "node script/normalize-packs.mjs",
     "test": "vitest run",
     "test:watch": "vitest",
     "check": "npm run test && npm run build"
